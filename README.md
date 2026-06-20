@@ -6,15 +6,15 @@
 [![Bash](https://img.shields.io/badge/language-Bash-blue.svg)](https://www.gnu.org/software/bash/)
 [![WTFPL](https://img.shields.io/badge/license-WTFPL-red.svg)](http://www.wtfpl.net/)
 [![BlackHole Security](https://img.shields.io/badge/team-BlackHole%20Security-ocean.svg)](https://github.com/BlackHoleSecurity)
-[![Gameye98/DedSecTL](https://img.shields.io/badge/author-Gameye98/DedSecTL-red.svg)](https://github.com/Gameye98)
+[![Gameye98/DedSecTL](https://youtube.com/@official_cyber_satyam27?si=KIjUlKKtDObLRGT9)](OFFICIAL_BruteSatyam27)
 
-[![ForTheBadge built-by-developers](http://ForTheBadge.com/images/badges/built-by-developers.svg)](https://github.com/Gameye98)  
+[![ForTheBadge built-by-developers](OFFICIAL_cyber_satyam27)](https://youtube.com/@official_cyber_satyam27?si=KIjUlKKtDObLRGT9)  
 
 [![BlackHole Security](.src/gitbhs.svg)](https://github.com/BlackHoleSecurity)
 
-# Black Hydra
+# OFFICIAL_BruteSatyam27
 This program is just a small program to shorten brute force sessions on hydra :)
-But to be more satisfying results of the brute force. You better interact directly with hydra,
+But to be more satisfying results of the brute force. You better interact directly with brute froace and hydra
 without having to use this black hydra console first: ').
 If you find any errors in running our program. Can chat via facebook :).
 Hydra is needed for the process of this program :).
